@@ -1,0 +1,17 @@
+{
+  "name": "shawoor-saqib-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Shawoor Saqib S.K — Full-Stack Software Developer & Generative AI Engineer",
+  "scripts": {
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "generative-ai",
+    "threejs",
+    "python"
+  ],
+  "author": "Shawoor Saqib S.K",
+  "license": "MIT"
+}
